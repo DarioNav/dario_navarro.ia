@@ -3,25 +3,116 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Darío Navarro | IA para abogados</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap">
+<title>Wrapped 2026 · Darío Navarro</title>
+<meta name="description" content="Los prompts para armar tu Wrapped 2026 como abogado con ChatGPT o Claude. Copialos con un toque.">
+<meta property="og:title" content="Wrapped 2026 · Darío Navarro">
+<meta property="og:description" content="Los prompts para armar tu año jurídico con IA, listos para copiar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-body{margin:0;background:#0B0B0B;color:#fff;font:17px/1.55 Inter,system-ui,sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:40px 20px}
-h1{font-family:'Archivo Black',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,8vw,56px);line-height:1;margin:0 0 12px}
-p{color:#A3A3A3;margin:0 0 30px}
-a.item{display:block;background:#161616;border:2px solid #2A2A2A;border-radius:20px;padding:20px;color:#fff;text-decoration:none;margin-bottom:14px}
-a.item b{display:block;font-size:20px}
-a.item span{color:#FFD400;font-weight:600}
-a.ig{color:#fff;font-weight:700;text-decoration:none;border-bottom:2px solid #FFD400}
+:root{--bg:#0B0B0B;--ink:#FFFFFF;--mute:#A3A3A3;--card:#161616;--line:#2A2A2A;--y:#FFD400}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.top a{color:var(--ink);text-decoration:none}
+.hero{padding:44px 0 28px;border-bottom:3px solid var(--line)}
+.year{font-family:'Archivo Black',sans-serif;color:var(--y);font-size:clamp(84px,24vw,170px);line-height:.9;letter-spacing:-.03em}
+h1{font-family:'Archivo Black',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,8vw,56px);line-height:1;letter-spacing:-.01em;margin:18px 0 14px}
+.lead{font-size:19px;margin:0;max-width:34em}
+.all{margin-top:22px}
+h2{font-family:'Archivo Black',sans-serif;font-weight:400;text-transform:uppercase;font-size:28px;line-height:1.05;margin:0 0 14px}
+.tag{display:inline-block;background:var(--y);color:#0B0B0B;font-weight:700;font-size:14px;letter-spacing:.06em;padding:5px 12px;margin-bottom:12px}
+section{padding:34px 0;border-bottom:3px solid var(--line)}
+ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+li{display:flex;gap:14px}
+li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--y);margin-top:9px}
+b,strong{color:var(--y)}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:22px 20px 20px}
+.prompt{white-space:pre-wrap;font-size:17px;line-height:1.55;margin:0 0 18px;overflow-wrap:anywhere}
+button{font:700 17px Inter,sans-serif;min-height:52px;width:100%;border:0;border-radius:999px;background:var(--y);color:#0B0B0B;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;-webkit-tap-highlight-color:transparent}
+button:active{transform:scale(.98)}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+button.done{background:#fff}
+button.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.tip{display:flex;gap:12px;color:var(--ink);font-size:16px;margin-top:14px}
+.tip svg{flex:none;margin-top:2px}
+.note{color:var(--mute);font-size:15px}
+footer{padding-top:30px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+footer a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:2px solid var(--y)}
+@media(min-width:700px){button{width:auto;padding:0 28px}.prompt{font-size:18px}}
+@media(prefers-reduced-motion:reduce){button:active{transform:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<h1>IA para abogados</h1>
-<p>Prompts y guías de @darionavarro.ia, listos para copiar.</p>
-<a class="item" href="wrapped-2026/"><b>Tu Wrapped 2026 como abogado</b><span>4 prompts →</span></a>
-<p style="margin-top:30px"><a class="ig" href="https://www.instagram.com/darionavarro.ia/">Seguime en Instagram</a></p>
+<div class="top"><a href="https://www.instagram.com/darionavarro.ia/">@darionavarro.ia</a><span>IA para abogados</span></div>
+
+<header class="hero">
+<div class="year" aria-hidden="true">2026</div>
+<h1>Wrapped 2026<br>Darío Navarro</h1>
+<p class="lead">Tus 3 prompts para armar el Wrapped 2026 como abogado. Tocá <b>Copiar</b> y pegalos en ChatGPT o Claude, en el mismo chat y en orden.</p>
+<div class="all"><button class="ghost" id="copyAll" type="button">Copiar todos los prompts juntos</button></div>
+</header>
+
+<section>
+<span class="tag">PASO 1</span>
+<h2>Antes de empezar</h2>
+<ul>
+<li><span>Activá la <b>memoria</b> y la opción de <b>consultar chats anteriores</b> en la configuración de ChatGPT o Claude.</span></li>
+<li><span>Usá la cuenta donde hiciste tus consultas de trabajo durante el año.</span></li>
+<li><span>¿Casi no la usaste? Pegale primero una lista de lo que hiciste este año y que arme el Wrapped con eso.</span></li>
+</ul>
+</section>
+
+<main id="steps"></main>
+
+<section>
+<p class="note">Antes de publicar tu Wrapped, revisá que no aparezca ningún dato de clientes, partes ni expedientes: la memoria recuerda todo. La IA te ayuda a mirar tu año; las conclusiones las sacás vos.</p>
+<footer><span>Si lo compartís, etiquetame.</span><a href="https://www.instagram.com/darionavarro.ia/">Seguime en @darionavarro.ia</a></footer>
+</section>
 </div>
+
+<script>
+{
+const STEPS=[
+{tag:'PASO 2',title:'Pedile tu Wrapped',tip:'La última línea es clave: sin ella, la IA completa lo que no sabe.',text:`Armá mi Wrapped 2026 como abogado, solo con lo que hablamos este año:
+1. Mis 3 temas jurídicos más consultados.
+2. El escrito que más te pedí.
+3. Mi error más repetido al pedirte cosas.
+4. Las horas que estimás que me ahorraste.
+5. Un título para mi año, como si fuera una película.
+No inventes: si no tenés el dato, decilo.`},
+{tag:'PASO 3',title:'Convertilo en imagen',tip:'Antes de publicarla, revisá que no se filtre ningún dato de un caso.',text:'Ahora hacé una imagen vertical estilo Wrapped con esos datos: fondo oscuro, números grandes y el título de mi año. Sin nombres de clientes, partes ni expedientes.'},
+{tag:'PASO 4',title:'La versión sin filtro',tip:'Esta es la parte que no se comparte, pero es la que más te sirve.',text:'Ahora sé brutalmente honesto: ¿en qué te usé mal este año? Decime una tarea que te delegué y debería haber hecho yo, y otra que hice yo y podrías haber hecho vos.'}
+];
+const bulb='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD400" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>';
+const icon='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>';
+const root=document.getElementById('steps');
+STEPS.forEach((s,i)=>{
+const sec=document.createElement('section');
+sec.innerHTML=`<span class="tag"></span><h2></h2><div class="card"><p class="prompt"></p><button type="button">${icon}<span>Copiar prompt</span></button></div><div class="tip">${bulb}<span></span></div>`;
+sec.querySelector('.tag').textContent=s.tag;
+sec.querySelector('h2').textContent=s.title;
+sec.querySelector('.prompt').textContent=s.text;
+sec.querySelector('.tip span').textContent=s.tip;
+sec.querySelector('button').addEventListener('click',e=>copy(s.text,e.currentTarget,'Copiado ✓'));
+root.appendChild(sec);
+});
+async function copy(text,btn,ok){
+let done=false;
+try{await navigator.clipboard.writeText(text);done=true}catch(e){
+const t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();t.setSelectionRange(0,text.length);
+try{done=document.execCommand('copy')}catch(_){}t.remove()}
+const label=btn.querySelector('span')||btn,prev=label.textContent;
+label.textContent=done?ok:'Mantené apretado el texto para copiarlo';
+btn.classList.toggle('done',done);
+setTimeout(()=>{label.textContent=prev;btn.classList.remove('done')},2200);
+}
+document.getElementById('copyAll').addEventListener('click',e=>copy(STEPS.map(s=>`${s.tag} · ${s.title}\n${s.text}`).join('\n\n'),e.currentTarget,'Copiados los 3 prompts ✓'));
+}
+</script>
 </body>
 </html>
