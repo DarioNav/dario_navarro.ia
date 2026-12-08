@@ -48,12 +48,12 @@ footer a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:2px
 </head>
 <body>
 <div class="wrap">
-<div class="top"><a href="https://www.instagram.com/darionavarro.ia/">@darionavarro.ia</a><a href="https://www.instagram.com/darionavarro.ia/">Mi Instagram ↗</a></div>
+<div class="top" style="justify-content:flex-end"><a href="https://www.instagram.com/darionavarro.ia/">@darionavarro.ia</a></div>
 
 <header class="hero">
-<div class="year" aria-hidden="true">2026</div>
-<h1>Wrapped 2026</h1>
-<p class="lead">Tus prompts para armar el Wrapped 2026 como abogado. Tocá <b>Copiar</b> y pegalos en ChatGPT o Claude, en el mismo chat y en orden.</p>
+<h1 style="margin:0 0 4px;font-size:clamp(44px,15.5vw,120px);line-height:.9">Wrapped</h1>
+<div class="year">2026</div>
+<p class="lead" style="margin-top:22px">Copiá los prompts y pegalos en la IA que más usaste este año, en el mismo chat y en orden.</p>
 </header>
 
 <main id="steps"></main>
@@ -74,7 +74,8 @@ const STEPS=[
 4. Las horas que estimás que me ahorraste.
 5. Un título para mi año, como si fuera una película.
 No inventes: si no tenés el dato, decilo.`},
-{tag:'PASO 2',title:'La versión sin filtro',tip:'Esta es la parte que no se comparte, pero es la que más te sirve.',text:'Ahora sé brutalmente honesto: ¿en qué te usé mal este año? Decime una tarea que te delegué y debería haber hecho yo, y otra que hice yo y podrías haber hecho vos.'}
+{tag:'PASO 2',title:'La versión sin filtro',tip:'Esta es la parte que no se comparte, pero es la que más te sirve.',text:'Ahora sé brutalmente honesto: ¿en qué te usé mal este año? Decime una tarea que te delegué y debería haber hecho yo, y otra que hice yo y podrías haber hecho vos.'},
+{tag:'PASO 3',title:'De Wrapped a plan 2027',tip:'Así el Wrapped deja de ser un juego y se convierte en tu plan de trabajo.',text:'Con este resumen, proponeme 3 objetivos concretos para usar mejor la IA en mi práctica en 2027. Para cada uno, una primera acción que pueda hacer en enero.'}
 ];
 const bulb='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD400" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>';
 const icon='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>';
