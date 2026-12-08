@@ -48,13 +48,12 @@ footer a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:2px
 </head>
 <body>
 <div class="wrap">
-<div class="top"><a href="https://www.instagram.com/darionavarro.ia/">@darionavarro.ia</a><span>IA para abogados</span></div>
+<div class="top"><a href="https://www.instagram.com/darionavarro.ia/">@darionavarro.ia</a><a href="https://www.instagram.com/darionavarro.ia/">Mi Instagram ↗</a></div>
 
 <header class="hero">
 <div class="year" aria-hidden="true">2026</div>
-<h1>Wrapped 2026<br>Darío Navarro</h1>
-<p class="lead">Tus 3 prompts para armar el Wrapped 2026 como abogado. Tocá <b>Copiar</b> y pegalos en ChatGPT o Claude, en el mismo chat y en orden.</p>
-<div class="all"><button class="ghost" id="copyAll" type="button">Copiar todos los prompts juntos</button></div>
+<h1>Wrapped 2026</h1>
+<p class="lead">Tus prompts para armar el Wrapped 2026 como abogado. Tocá <b>Copiar</b> y pegalos en ChatGPT o Claude, en el mismo chat y en orden.</p>
 </header>
 
 <main id="steps"></main>
@@ -75,8 +74,7 @@ const STEPS=[
 4. Las horas que estimás que me ahorraste.
 5. Un título para mi año, como si fuera una película.
 No inventes: si no tenés el dato, decilo.`},
-{tag:'PASO 2',title:'Convertilo en imagen',tip:'Antes de publicarla, revisá que no se filtre ningún dato de un caso.',text:'Ahora hacé una imagen vertical estilo Wrapped con esos datos: fondo oscuro, números grandes y el título de mi año. Sin nombres de clientes, partes ni expedientes.'},
-{tag:'PASO 3',title:'La versión sin filtro',tip:'Esta es la parte que no se comparte, pero es la que más te sirve.',text:'Ahora sé brutalmente honesto: ¿en qué te usé mal este año? Decime una tarea que te delegué y debería haber hecho yo, y otra que hice yo y podrías haber hecho vos.'}
+{tag:'PASO 2',title:'La versión sin filtro',tip:'Esta es la parte que no se comparte, pero es la que más te sirve.',text:'Ahora sé brutalmente honesto: ¿en qué te usé mal este año? Decime una tarea que te delegué y debería haber hecho yo, y otra que hice yo y podrías haber hecho vos.'}
 ];
 const bulb='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD400" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>';
 const icon='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>';
@@ -101,7 +99,6 @@ label.textContent=done?ok:'Mantené apretado el texto para copiarlo';
 btn.classList.toggle('done',done);
 setTimeout(()=>{label.textContent=prev;btn.classList.remove('done')},2200);
 }
-document.getElementById('copyAll').addEventListener('click',e=>copy(STEPS.map(s=>`${s.tag} · ${s.title}\n${s.text}`).join('\n\n'),e.currentTarget,'Copiados los 3 prompts ✓'));
 }
 </script>
 </body>
